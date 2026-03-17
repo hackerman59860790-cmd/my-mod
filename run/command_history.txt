@@ -1,0 +1,4 @@
+/summon minecraft:warden
+/enchant @s minecraft:wind_burst 3
+/enchant @s minecraft:density 5
+/summon minecraft:warden
